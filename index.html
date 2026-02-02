@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>اقتراح الطعام المناسب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+    <h2>  🍽موقع اقتراح الطعام</h2>
+    </div>
+        <h1>اقتراح الطعام المناسب لك</h1>
+        <div class="input-group">
+        <label for="name">الاسم:</label>
+        <input type="text" id="name" placeholder="ادخل اسمك">
+        <label for="weight" >الوزن (كجم):</label>
+        <input type="number" id="weight" placeholder="مثال:80">
+        <label for="height">الطول (سم):</label>
+        <input type="number" id="height" placeholder="مثال:175">
+        <label for="age">العمر:</label>
+        <input type="number" id="age" placeholder="مثال:25">
+        <label for="gender">الجنس:</label>
+        <select id="gender">
+            <option value="male">ذكر</option>
+            <option value="female">أنثى</option>
+        </select>
+    
+    <button onclick="suggestFood()">اقتراح الطعام</button>
+
+    <div id="mealBoxes"></div>
+    <div id="mealList"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

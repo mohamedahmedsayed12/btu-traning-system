@@ -1,0 +1,114 @@
+body {
+    font-family: 'Cairo', sans-serif;
+    background:  #b17ff7; 
+    margin: 0px;
+    direction: rtl;
+   
+}
+.navbar {
+  background-color: #8e24aa; /* يحدد لون خلفية شريط اعلي الصفحة بنفسجي غامق*/
+  color: white; /* لون النص ابيض*/
+  padding: 10px 20px;/* المسافة الداخلية داخل الـ navbar بين المحتوى وحواف الشريط.  12 فوق وتحت  20 دي يمين وشمال*/
+}
+
+.navbar h2 {
+  margin: 0; /*يحذف الهوامش الافتراضية للصفحة.*/
+  font-size: 20px; /*حجم الخط 20 بكسل*/
+}
+
+.input-group {
+    margin: 30px auto;/* يسيب مسافة من فوق وتحت 30 والجنب اليمين واليسار يكون تلقائي بحيث يكون في المنتصف*/
+    align-content: center;
+    border-radius: 19px; /*تدوير للحواف.*/
+    padding: 20px; /*المسافة الداخلية بين المحتوى وحدود العنصر.*/
+    background-color: white;
+    max-width: 600px;
+}
+ h1{
+    color: #6a1b9a; /*لون بنفسجي*/
+    margin-top: 2px; /*يسيب مسافه من فوق 2 بكسل*/
+    text-align: center; /*يخلي الجملة في النص*/
+}
+
+label {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+input, select {
+  width: 100%; /*يجعل حقل الإدخال أو القائمة المنسدلة يأخذ عرض كامل ل الشكل */
+  padding: 8px; /* المسافة الدخليه بين النص (ادخل اسمك) والحدود (الخط اللي فوق) 8 بكسل*/
+  margin-top: 4px;/*يضيف مسافة صغيرة فوق الحقل*/
+  border: 1px solid #ccc; /* سمك الخط الخارجي 1 شكله صلب ولونه رمادي فاتح*/
+  border-radius: 8px; /*شكل الحواف دائري*/
+  font-size: 14px; /*حجم خط الكلمه 14 بكسل*/
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer; /*يخلي شكل الماوس يبقى يد عند الوقوف على الزر.*/
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+button:hover {
+  background: rgb(148, 216, 45);
+}
+
+/* صناديق الوجبات */
+.meal-box {
+    padding: 10px;
+    margin: 10px 0;
+    cursor: pointer;
+    width: 200px;
+    text-align: center;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+
+    /* تأثير الحركة */
+    transition: all 0.3s ease;
+}
+
+/* تأثير hover */
+.meal-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgb(239, 7, 239);
+}
+
+/* ألوان لكل نوع وجبة */
+.meal-box.fatar {
+    background-color: #FF9800; /* برتقالي */
+}
+.meal-box.ghada {
+    background-color: #4CAF50; /* أخضر */
+}
+.meal-box.asha {
+    background-color: #2196F3; /* أزرق */
+}
+.meal-box.snack {
+    background-color: #9C27B0; /* بنفسجي */
+}
+
+/* شكل كل وجبة داخل الصندوق */
+.meal {
+    border: 1px solid #ffffff;
+    padding: 5px;
+    margin: 5px 0;
+    border-radius: 9px;
+    background-color: #9920f5;
+    color: white;
+
+    /* تأثير خفيف عند ظهور الوجبات */
+    transition: all 0.3s ease;
+}
+
+.meal:hover {
+    background-color: #0bd2ec;
+    transform: translateX(5px); /*(يحرك) العنصر أفقيًا ناحية اليمين بمقدار 5px.*/
+}
